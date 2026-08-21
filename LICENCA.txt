@@ -1,0 +1,21 @@
+LICENÇA MIT
+
+Copyright © 2026 Luiz Paulo Barrozo do Carmo
+
+É concedida permissão, gratuitamente, a qualquer pessoa que obtenha uma cópia
+deste software e dos arquivos de documentação associados (o “Software”), para
+usar o Software sem restrição, incluindo, sem limitação, os direitos de usar,
+copiar, modificar, mesclar, publicar, distribuir, sublicenciar e/ou vender
+cópias do Software, bem como permitir que outras pessoas o façam, sujeita às
+seguintes condições:
+
+O aviso de direitos autorais acima e este aviso de permissão deverão ser
+incluídos em todas as cópias ou partes substanciais do Software.
+
+O SOFTWARE É FORNECIDO “NO ESTADO EM QUE SE ENCONTRA”, SEM GARANTIA DE QUALQUER
+TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, ENTRE OUTRAS, AS GARANTIAS DE
+COMERCIALIZAÇÃO, ADEQUAÇÃO A UMA FINALIDADE ESPECÍFICA E NÃO VIOLAÇÃO. EM
+NENHUMA HIPÓTESE OS AUTORES OU TITULARES DOS DIREITOS AUTORAIS SERÃO
+RESPONSÁVEIS POR QUALQUER RECLAMAÇÃO, DANO OU OUTRA RESPONSABILIDADE, SEJA EM
+AÇÃO CONTRATUAL, ILÍCITO CIVIL OU OUTRA FORMA, DECORRENTE DO SOFTWARE, DO USO
+DO SOFTWARE OU DE OUTRAS RELAÇÕES COM O SOFTWARE.
